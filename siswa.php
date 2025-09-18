@@ -48,6 +48,9 @@
                     <a href="delete-siswa.php?nisn=<?= $data['nisn']?>">
                         <button>Hapus</button>
                     </a>
+                    <a href="edit-siswa.php?nisn=<?= $data['nisn']?>">
+                        <button>Edit</button>
+                    </a>
                 </td>
             </tr>
             <?php
